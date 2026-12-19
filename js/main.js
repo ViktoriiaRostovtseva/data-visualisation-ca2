@@ -164,7 +164,7 @@ form.addEventListener("submit", (event) => {
     status.className = "text-danger";
     return;
   }
-  status.textContent = `Thanks, ${name}. This page does not send mail. Write to x00230016@mytudublin.ie and include the note you just drafted.`;
+  status.textContent = `Thanks, ${name}. This page does not send mail. Write to rostovtseva.viktoriia@gmail.com and include the note you just drafted.`;
   status.className = "text-success";
   form.reset();
 });
